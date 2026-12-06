@@ -6,7 +6,7 @@
 
 ## Week of 2026-11-16
 
-- **Greenhouse (Zone 4):** Only peppers left and expected to die soon; then clear spent plants and note what to do with the beds.
+- **Greenhouse (Zone 4):** Peppers died and were cleared on 2026-12-06 (see [`PLAN.md` → Decisions log](PLAN.md#decisions-log)); nothing left to do here until spring.
 - **Indoor herbs:** All died — nothing to do for now.
 
 ## Week of 2026-11-23
